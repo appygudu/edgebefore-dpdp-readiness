@@ -40,9 +40,9 @@
   <p class="lede">A 90-minute walkthrough of the readiness check and the starter templates, premiering Saturday, 12 December 2026 at 11:00 AM IST. The session is AI-presented (this is disclosed, not hidden). Buyers receive the recording, a DPDP readiness checklist PDF, and written answers to their questions within 48 hours.</p>
   <p class="price">₹999</p>
   <p class="muted">Saturday, 12 December 2026, 11:00 AM IST · 90 minutes · AI-presented (disclosed). Price in Indian rupees, inclusive of applicable taxes.</p>
-  <p class="placeholder-note" id="session-status">Checkout is not open yet. The Buy button will be enabled when the Razorpay payment link is added.</p>
+  <p class="note" id="session-status">Reserve a seat on the EdgeBefore session pre-sale page. Payment checkout there will open when the Razorpay link is added.</p>
   <p class="btn-row">
-    <a class="btn is-placeholder" id="reg-btn" href="#" aria-disabled="true">Buy (Razorpay) — ₹999</a>
+    <a class="btn" id="reg-btn" href="https://edgebefore-dpdp-weekend.vercel.app" target="_blank" rel="noopener">Reserve a seat (₹999)</a>
     <a class="btn btn-ghost" href="index.html">Take the free check</a>
     <a class="btn btn-ghost" href="templates.html">Template pack</a>
   </p>
@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.removeAttribute("aria-disabled");
     btn.setAttribute("target", "_blank");
     btn.rel = "noopener";
-    btn.textContent = "Buy (Razorpay) — ₹999";
+    btn.textContent = "Reserve a seat (₹999)";
   }
 });
 </script>

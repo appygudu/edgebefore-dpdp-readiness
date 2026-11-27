@@ -15,8 +15,8 @@ window.EB_DPDP = {
     dateLabel: "Saturday, 12 December 2026, 11:00 AM IST",
     duration: "90 minutes",
     priceInr: 999,
-    registerUrl: "",
-    status: "A 90-minute, AI-presented session premiering Saturday, 12 December 2026 at 11:00 AM IST. Checkout is not open yet: the Buy button will be enabled when the Razorpay payment link is added."
+    registerUrl: "https://edgebefore-dpdp-weekend.vercel.app",
+    status: "A 90-minute, AI-presented session premiering Saturday, 12 December 2026 at 11:00 AM IST. Reserve a seat on the session pre-sale page."
   },
   setup: {
     starter: { name: "DPDP Setup Starter", priceInr: 4999, days: 3, razorpayUrl: "" },

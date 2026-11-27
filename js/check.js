@@ -86,7 +86,7 @@
       <div class="btn-row">
         <button type="button" class="btn-ghost" id="copy-summary">Copy a text summary</button>
         <a class="btn" href="templates.html">See the template pack</a>
-        <a class="btn btn-ghost" href="session.html">Live session</a>
+        <a class="btn" href="https://edgebefore-dpdp-weekend.vercel.app" target="_blank" rel="noopener">Reserve a seat (₹999)</a>
       </div>`;
 
     const summary = [
