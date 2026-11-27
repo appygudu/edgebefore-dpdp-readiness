@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DPDP readiness live session | EdgeBefore</title>
+  <meta name="description" content="A planned EdgeBefore walkthrough of DPDP readiness for Indian startups and teams. Dates and registration will be published when the session is scheduled.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://edgebefore-dpdp-readiness.vercel.app/session.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DPDP readiness live session | EdgeBefore">
+  <meta property="og:description" content="A planned EdgeBefore walkthrough of DPDP readiness for Indian startups and teams. Dates and registration will be published when the session is scheduled.">
+  <meta property="og:url" content="https://edgebefore-dpdp-readiness.vercel.app/session.html">
+  <meta property="og:site_name" content="EdgeBefore">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="DPDP readiness live session | EdgeBefore">
+  <meta name="twitter:description" content="A planned EdgeBefore walkthrough of DPDP readiness for Indian startups and teams. Dates and registration will be published when the session is scheduled.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="index.html">EdgeBefore</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Readiness check</a>
+      <a href="templates.html">Templates</a>
+      <a href="session.html">Live session</a>
+      <a href="setup.html">Setup</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap hero">
+  <p class="section-label">Live session · EdgeBefore</p>
+  <h1>DPDP readiness live session</h1>
+  <p class="lede">A 90-minute walkthrough of the readiness check and the starter templates, premiering Saturday, 12 December 2026 at 11:00 AM IST. The session is AI-presented (this is disclosed, not hidden). Buyers receive the recording, a DPDP readiness checklist PDF, and written answers to their questions within 48 hours.</p>
+  <p class="price">₹999</p>
+  <p class="muted">Saturday, 12 December 2026, 11:00 AM IST · 90 minutes · AI-presented (disclosed). Price in Indian rupees, inclusive of applicable taxes.</p>
+  <p class="placeholder-note" id="session-status">Checkout is not open yet. The Buy button will be enabled when the Razorpay payment link is added.</p>
+  <p class="btn-row">
+    <a class="btn is-placeholder" id="reg-btn" href="#" aria-disabled="true">Buy (Razorpay) — ₹999</a>
+    <a class="btn btn-ghost" href="index.html">Take the free check</a>
+    <a class="btn btn-ghost" href="templates.html">Template pack</a>
+  </p>
+</div>
+<div class="wrap">
+  <section>
+    <h2>What the session is for</h2>
+    <p>The session walks through the same ground as the free check: when the duties start, notices and consent, processors and security, breach intimation, rights and grievances, and (where relevant) children’s data. It is general information, not a consultation on your facts, and not legal advice. It is AI-presented; that fact is stated here and will be stated in the session.</p>
+    <p>The premiere date, length and price are stated above. We will not show a countdown, a seat count, or testimonials. A recording is included with the ticket.</p>
+  </section>
+  <section>
+    <h2>Stay aligned with the official text</h2>
+    <p>Come with the official Act, Rules and commencement notification to hand, or use the source links in the footer. The session will cite those texts; it will not invent obligations that are not in them.</p>
+  </section>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const cfg = window.EB_DPDP && window.EB_DPDP.session;
+  if (!cfg) return;
+  const btn = document.getElementById("reg-btn");
+  const status = document.getElementById("session-status");
+  if (cfg.status && status) status.textContent = cfg.status;
+  if (cfg.registerUrl && btn) {
+    btn.href = cfg.registerUrl;
+    btn.classList.remove("is-placeholder");
+    btn.removeAttribute("aria-disabled");
+    btn.setAttribute("target", "_blank");
+    btn.rel = "noopener";
+    btn.textContent = "Buy (Razorpay) — ₹999";
+  }
+});
+</script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand"><a href="https://www.edgebefore.com">EdgeBefore</a></p>
+    <p>General information, not legal advice. This tool is not a certification, an audit, or a guarantee of compliance or any other outcome. It does not replace advice from a qualified advocate on your facts. Always check the official text before you rely on a statement.</p>
+    <p>Email: <a href="mailto:info@edgebefore.com">info@edgebefore.com</a> · Grievance Officer: <a href="mailto:grievance@edgebefore.com">grievance@edgebefore.com</a></p>
+    <p class="sources">Official sources:
+      <a href="https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf">DPDP Act, 2023 (MeitY PDF)</a> ·
+      <a href="https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf">DPDP Rules, 2025 (Gazette, 13 Nov 2025)</a> ·
+      <a href="https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf">Commencement notification, G.S.R. 843(E)</a>
+    </p>
+    <p class="tiny">© EdgeBefore. Registered name: EdgeBefore. Address: India.</p>
+  </div>
+</footer>
+
+</body>
+</html>

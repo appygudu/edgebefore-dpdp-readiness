@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DPDP Starter Template Pack | EdgeBefore</title>
+  <meta name="description" content="Adaptable templates to help an Indian startup prepare for the DPDP Act, 2023 and DPDP Rules, 2025. Suggested price ₹1,499, via Razorpay when checkout is live.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://edgebefore-dpdp-readiness.vercel.app/templates.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DPDP Starter Template Pack | EdgeBefore">
+  <meta property="og:description" content="Adaptable templates to help an Indian startup prepare for the DPDP Act, 2023 and DPDP Rules, 2025. Suggested price ₹1,499, via Razorpay when checkout is live.">
+  <meta property="og:url" content="https://edgebefore-dpdp-readiness.vercel.app/templates.html">
+  <meta property="og:site_name" content="EdgeBefore">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="DPDP Starter Template Pack | EdgeBefore">
+  <meta name="twitter:description" content="Adaptable templates to help an Indian startup prepare for the DPDP Act, 2023 and DPDP Rules, 2025. Suggested price ₹1,499, via Razorpay when checkout is live.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="index.html">EdgeBefore</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Readiness check</a>
+      <a href="templates.html">Templates</a>
+      <a href="session.html">Live session</a>
+      <a href="setup.html">Setup</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap hero">
+  <p class="section-label">Paid pack · EdgeBefore</p>
+  <h1>DPDP Starter Template Pack</h1>
+  <p class="lede">A practical set of adaptable templates to help an Indian startup or small business prepare for the Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025. The pack is being prepared. Checkout will open when the Razorpay payment link is added.</p>
+  <p class="price">₹1,499</p>
+  <p class="muted">Suggested price in Indian rupees, inclusive of applicable taxes. Checkout will use Razorpay when the payment link is ready.</p>
+  <p class="placeholder-note" id="buy-note"><strong>Buy (Razorpay) — not live yet.</strong> The payment button will be enabled once a Razorpay Payment Link has been created for this pack. Do not send payment by any other route.</p>
+  <p class="btn-row">
+    <a class="btn is-placeholder" id="buy-btn" href="#" aria-disabled="true" rel="noopener">Buy (Razorpay) — ₹1,499</a>
+    <a class="btn btn-ghost" href="index.html">Take the free check first</a>
+  </p>
+</div>
+<div class="wrap">
+  <section>
+    <h2>What the pack is for</h2>
+    <p>The free readiness check tells you where the gaps are. This pack is meant to give you starting documents you can adapt — not a substitute for advice on your facts. Planned contents, which will be confirmed when the pack is published:</p>
+    <ul class="plain">
+      <li>A stand-alone privacy notice outline aligned to section 5 and Rule 3.</li>
+      <li>Consent and withdrawal wording, including a path that is comparable in ease to giving consent (s. 6(4)).</li>
+      <li>A processor contract clause covering reasonable security safeguards (s. 8(2); Rule 6(1)(f)).</li>
+      <li>Rights-request and grievance-handling forms (ss. 11–14; Rule 14).</li>
+      <li>A contact-person / notice-to-existing-users checklist (s. 5(2); s. 8(9); Rule 9).</li>
+      <li>A breach-intimation checklist keyed to Rule 7 (immediate Board notice, 72-hour follow-up, and notice to affected people).</li>
+    </ul>
+    <p>The pack is general information, not legal advice. Templates will need to be adapted to your processing, sector and any other law that applies to you. No regulatory or other outcome is guaranteed.</p>
+  </section>
+  <section>
+    <h2>How this sits with the live session</h2>
+    <p>A live walkthrough is being planned separately. You can use the pack on your own, or together with the session once dates are published. See the <a href="session.html">Live session</a> page.</p>
+  </section>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const cfg = window.EB_DPDP && window.EB_DPDP.pack;
+  if (!cfg) return;
+  const btn = document.getElementById("buy-btn");
+  const note = document.getElementById("buy-note");
+  if (cfg.priceInr && btn) btn.textContent = "Buy (Razorpay) — ₹" + cfg.priceInr.toLocaleString("en-IN");
+  if (cfg.razorpayUrl) {
+    btn.href = cfg.razorpayUrl;
+    btn.classList.remove("is-placeholder");
+    btn.removeAttribute("aria-disabled");
+    btn.setAttribute("target", "_blank");
+    if (note) note.innerHTML = "<strong>Pay with Razorpay.</strong> You will be taken to a Razorpay checkout page. After paying, email <a href=\"mailto:info@edgebefore.com\">info@edgebefore.com</a> with your name, the product and the payment reference if a download is not shown automatically.";
+  }
+});
+</script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand"><a href="https://www.edgebefore.com">EdgeBefore</a></p>
+    <p>General information, not legal advice. This tool is not a certification, an audit, or a guarantee of compliance or any other outcome. It does not replace advice from a qualified advocate on your facts. Always check the official text before you rely on a statement.</p>
+    <p>Email: <a href="mailto:info@edgebefore.com">info@edgebefore.com</a> · Grievance Officer: <a href="mailto:grievance@edgebefore.com">grievance@edgebefore.com</a></p>
+    <p class="sources">Official sources:
+      <a href="https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf">DPDP Act, 2023 (MeitY PDF)</a> ·
+      <a href="https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf">DPDP Rules, 2025 (Gazette, 13 Nov 2025)</a> ·
+      <a href="https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf">Commencement notification, G.S.R. 843(E)</a>
+    </p>
+    <p class="tiny">© EdgeBefore. Registered name: EdgeBefore. Address: India.</p>
+  </div>
+</footer>
+
+</body>
+</html>

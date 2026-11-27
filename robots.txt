@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edgebefore-dpdp-readiness.vercel.app/sitemap.xml
